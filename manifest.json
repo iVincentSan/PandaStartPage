@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "极简起始页",
+  "version": "3.0",
+  "description": "一个轻量级的自定义新标签页",
+  "chrome_url_overrides": {
+    "newtab": "index.html"
+  },
+  "icons": {
+    "128": "icon.png"
+  },
+  "permissions": [
+    "storage",
+    "unlimitedStorage",
+    "tabs"
+  ]
+}

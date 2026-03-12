@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>新标签页</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="background"></div>
+    
+    <div id="canvas"></div>
+
+    <div class="actions">
+        <button id="add-link-btn" class="glass-btn small-btn" title="添加网址">➕</button>
+        <button id="add-note-btn" class="glass-btn small-btn" title="添加便签">📝</button>
+        <label for="bg-uploader" class="glass-btn small-btn" title="更换背景">🖼️</label>
+        <input type="file" id="bg-uploader" accept="image/*" style="display: none;">
+        <input type="file" id="icon-uploader" accept="image/*" style="display: none;">
+        <div class="divider"></div>
+        
+        <button class="glass-btn small-btn sys-btn" data-url="chrome://bookmarks/" title="书签管理">🔖</button>
+        <button class="glass-btn small-btn sys-btn" data-url="chrome://history/" title="历史记录">🕒</button>
+        <button class="glass-btn small-btn sys-btn" data-url="chrome://downloads/" title="下载内容">⬇️</button>
+        <button class="glass-btn small-btn sys-btn" data-url="chrome://extensions/" title="扩展程序">🧩</button>
+        <button class="glass-btn small-btn sys-btn" data-url="https://chrome.google.com/webstore" title="应用商店">🛍️</button>
+    </div>
+
+    <div id="context-menu" class="glass hidden">
+        <div class="menu-item" id="menu-rename">重命名</div>
+        <div class="menu-item" id="menu-edit-url">编辑网址</div>
+        <div class="menu-item" id="menu-edit-icon">修改图标</div>
+        <div class="menu-item delete-text" id="menu-delete">删除</div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
